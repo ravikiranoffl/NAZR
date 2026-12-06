@@ -1,5 +1,25 @@
 [
   {
+    "run_id": 47717322244,
+    "status": "completed",
+    "conclusion": "success",
+    "started_at": "2026-12-06T23:37:29Z",
+    "updated_at": "2026-12-06T23:37:53Z",
+    "duration_seconds": 24,
+    "trigger_event": "schedule",
+    "html_url": "https://github.com/ravikiranoffl/ARTH/actions/runs/47717322244"
+  },
+  {
+    "run_id": 47669901171,
+    "status": "completed",
+    "conclusion": "success",
+    "started_at": "2026-12-06T15:55:51Z",
+    "updated_at": "2026-12-06T15:56:12Z",
+    "duration_seconds": 21,
+    "trigger_event": "schedule",
+    "html_url": "https://github.com/ravikiranoffl/ARTH/actions/runs/47669901171"
+  },
+  {
     "run_id": 47582437156,
     "status": "completed",
     "conclusion": "success",
