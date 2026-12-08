@@ -1,5 +1,15 @@
 [
   {
+    "run_id": 47985900520,
+    "status": "completed",
+    "conclusion": "failure",
+    "started_at": "2026-12-08T04:21:19Z",
+    "updated_at": "2026-12-08T04:25:08Z",
+    "duration_seconds": 229,
+    "trigger_event": "schedule",
+    "html_url": "https://github.com/ravikiranoffl/TGCA/actions/runs/47985900520"
+  },
+  {
     "run_id": 47741899939,
     "status": "completed",
     "conclusion": "failure",
