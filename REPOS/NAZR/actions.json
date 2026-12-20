@@ -1,5 +1,25 @@
 [
   {
+    "run_id": 50652261539,
+    "status": "in_progress",
+    "conclusion": null,
+    "started_at": "2026-12-20T16:45:46Z",
+    "updated_at": "2026-12-20T16:45:53Z",
+    "duration_seconds": 7,
+    "trigger_event": "schedule",
+    "html_url": "https://github.com/ravikiranoffl/NAZR/actions/runs/50652261539"
+  },
+  {
+    "run_id": 50619859771,
+    "status": "completed",
+    "conclusion": "success",
+    "started_at": "2026-12-20T11:35:08Z",
+    "updated_at": "2026-12-20T11:36:02Z",
+    "duration_seconds": 54,
+    "trigger_event": "dynamic",
+    "html_url": "https://github.com/ravikiranoffl/NAZR/actions/runs/50619859771"
+  },
+  {
     "run_id": 50619818999,
     "status": "in_progress",
     "conclusion": null,
