@@ -1,5 +1,25 @@
 [
   {
+    "run_id": 52024470814,
+    "status": "completed",
+    "conclusion": "success",
+    "started_at": "2026-12-26T23:23:59Z",
+    "updated_at": "2026-12-26T23:24:49Z",
+    "duration_seconds": 50,
+    "trigger_event": "dynamic",
+    "html_url": "https://github.com/ravikiranoffl/MARG/actions/runs/52024470814"
+  },
+  {
+    "run_id": 52024430027,
+    "status": "completed",
+    "conclusion": "success",
+    "started_at": "2026-12-26T23:23:37Z",
+    "updated_at": "2026-12-26T23:24:02Z",
+    "duration_seconds": 25,
+    "trigger_event": "schedule",
+    "html_url": "https://github.com/ravikiranoffl/MARG/actions/runs/52024430027"
+  },
+  {
     "run_id": 51991077345,
     "status": "completed",
     "conclusion": "success",
