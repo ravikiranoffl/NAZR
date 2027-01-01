@@ -1,5 +1,15 @@
 [
   {
+    "run_id": 53119881455,
+    "status": "completed",
+    "conclusion": "success",
+    "started_at": "2027-01-01T09:33:10Z",
+    "updated_at": "2027-01-01T09:33:23Z",
+    "duration_seconds": 13,
+    "trigger_event": "schedule",
+    "html_url": "https://github.com/ravikiranoffl/RULE/actions/runs/53119881455"
+  },
+  {
     "run_id": 52937005321,
     "status": "completed",
     "conclusion": "success",
